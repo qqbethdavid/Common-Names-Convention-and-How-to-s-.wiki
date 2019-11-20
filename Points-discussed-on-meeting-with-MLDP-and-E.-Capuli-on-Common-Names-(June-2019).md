@@ -16,5 +16,5 @@ ____RANK 1 = AFS and FAO/Legal common name____
    remarks field   i.e. “also used in Ref. XXXX.
 
 
-RANK 2 = Name used in the national or official language of the country.   
+**RANK 2 = Name used in the national or official language of the country **  
 
