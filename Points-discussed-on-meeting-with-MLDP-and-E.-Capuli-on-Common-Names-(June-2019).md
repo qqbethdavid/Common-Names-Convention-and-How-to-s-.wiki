@@ -16,21 +16,21 @@ ____RANK 1 = AFS and FAO/Legal common name____
    remarks field   i.e. “also used in Ref. XXXX.
 
 
-RANK 2 = Name used in the national or official language of the country
+## RANK 2 = Name used in the national or official language of the country
    Example: in the Philippines the official language is Tagalog, Filipino and English 
    i.e. Plectropomus leopardus  in Tagalog is Lapu-lapu. This common name is ranked 2.
 
 
-RANK 3 = Name used in other indigenous languages not considered official or national. 
+## RANK 3 = Name used in other indigenous languages not considered official or national. 
    In the Philippines some examples of these languages are Bicolano, Visayan, Pangasinan, etc. 
    i.e. Plectropomus leopardus in other languages such as Bicolano, Visayan, Pangasinan are pugapo, labungan, and takulit, 
         respectively. These are ranked 3 . 
 
-RANK 4 = Name used in language not indigenous to the country but has been adopted either for its official or international use. 
+## RANK 4 = Name used in language not indigenous to the country but has been adopted either for its official or international use. 
    e.g. The Philippines has foreign languages it has adopted such as Spanish, Chavacano, Arabic, Malay and Chinese. Common 
         names in these languages can be ranked as 4. 
 
-RANK 5 = Name not displayed. These are names that are offensive or politically incorrect and shall not be displayed in any Fishbase or SealifeBase output.  
+## RANK 5 = Name not displayed. These are names that are offensive or politically incorrect and shall not be displayed in any Fishbase or SealifeBase output.  
    e.g. ‘jewfish’ in FishBase
 
 ## Some points in ranking:
