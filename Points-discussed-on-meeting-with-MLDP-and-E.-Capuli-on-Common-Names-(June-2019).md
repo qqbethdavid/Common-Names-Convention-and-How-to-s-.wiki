@@ -33,10 +33,15 @@ Welcome to the Common-Names-Convention-and-How-to-s- wiki!
 ### RANK 5 = Name not displayed. These are names that are offensive or politically incorrect and shall not be displayed in any Fishbase or SealifeBase output.  
    e.g. ‘jewfish’ in FishBase
 
+
+
 ### Some points in ranking:
 
-      In ranking there is a need to know the languages in a certain country and which languages have an official status, 
+     
+In ranking there is a need to know the languages in a certain country and which languages have an official status,
 are in use widespread or are indigenous or threatened. It also helps if the population of the users of a particular language is known because it may help us to determine if this is a national, official language or it is just a commonly used language. We check the language and get the most recent and updated information on which languages are national, official, etc. We update these languages using an International Standard ISO (e.g.  Ethnologue, it has a website but you’ll need to register to access most of the information in it. It lists the current status of languages and the number of users). 
+
+
 
 
 # II. NEW AND OLD ASFIS and FAO NAMES
@@ -51,6 +56,8 @@ In the case of ASFIS or FAO names which have been updated creating either a repe
    new reference number.
    Then the old name will be tagged as FAO old in the “Type” field and the rank will be zero.   The new FAO name in the 
    current/new updated version will assume Rank 1. 
+
+
 
 # III. THE USE OF MODIFIERS
 
@@ -90,6 +97,8 @@ The first modifier is ‘king’ and the second modifier is ‘red’.
         countries that the author included in his study and it is not indicated where the sampling was done); 
    1.3.	Or you cannot say for sure what country it is because there is some conflict between the site where the experiment 
         was done and the nationality of the author. 
+
+
 
 
 ## Cases:
